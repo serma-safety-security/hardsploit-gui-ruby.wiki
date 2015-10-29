@@ -10,4 +10,3 @@
 
 * MISC
     * [UC FIRMWARE UPDATE](uc-firmware-update)
-    * [GET VERSIONS](get-versions)
