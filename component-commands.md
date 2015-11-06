@@ -18,7 +18,7 @@
 
 ### INTRODUCTION
 
-Hardsploit was created to interact with components, chips of different sizes and purposes. All of them need specifics instructions to be able to communicate with you. Hardsploit offers you the possibility to interact with three types of BUS: Parallel, SPI and I2C. Trust us, it's just a beginning, more will come in the future ! Because every BUS is different we give you a different module for each BUS.
+Hardsploit was created to interact with components, chips of different sizes and purposes. All of them use specifics instructions to be able to communicate. Hardsploit offers the possibility to interact with three types of BUS: Parallel, SPI and I2C. Trust us, it's just a beginning, [more will come in the future](http://hardsploit.io/roadmap/) ! Because every BUS is different we give you a different module for each BUS.
 
 First, you don't need commands for the parallel BUS. The two available options are the Dump and Full Dump.
 
@@ -63,7 +63,7 @@ The first step is to give Hardsploit some information: the savable parameters. Y
 ![component-cmd-data-para](pictures/component-commands/component-cmd-data-para.png)
 
 Once it's done save them by clicking on the "Save" button
-The parameters will be saved everytime you use the dump option (full or partial). In this way it's easier to change thoose values without having to click the save button each time.
+The parameters will be saved everytime you use the dump option (full or partial). In this way it's easier to change these values without having to click the save button each time.
 
 #### Parallel Dump
 
@@ -93,7 +93,7 @@ The SPI command interface is divided in three parts:
 
 * The command table
 
-    Here you can find all the commands you saved with their name and global description. You can filter the result by using the filter field in the top of the table.
+    Here you can find all the commands you saved with their names and global descriptions. You can filter the results by using the filter field in the top of the table.
 
 * The savable parameters
 
@@ -108,7 +108,7 @@ The SPI command interface is divided in three parts:
 
 * The dump parameters
 
-    Start and stop address for a partial dump, you just need the total size parameters to launch the full dump
+    Start and stop address for a partial dump, you just need the total size parameters to launch a full dump
 
 #### SPI Dump
 
@@ -267,7 +267,7 @@ To create a new I2C command, it's easy:
 
   You just need to complete the 5 (in this example) bytes you want to write then click the "Add" button and your new command will appear in the Command Table, ready to execute !
 
-  Of course you can always customize your command by adding / removing /cloning ("+" / "-" / "Clone" button) a byte row directly, but don't forget to update the payload size
+  Of course you can always customize your command by adding / removing /cloning ("+" / "-" / "Clone" buttons) a byte row directly, but don't forget to update the payload size
 
   By clicking on your new command name in the Command table you will have 5 options:
 
@@ -277,12 +277,12 @@ To create a new I2C command, it's easy:
   4. Delete: Delete your command and the associated bytes
   5. Concatenate:
 
-    This one needs more details. Let's assume you want to read something on your component. You first need to write the start pointer before reading anything right ?
+    Let's assume you want to read something on your component. You first have to write the start pointer before reading anything right ?
     Well that's two commands:
 
-    * One for writing the pointer
+    * One to write the pointer
     * One to read the bytes.
 
     And maybe you will need to write this pointer with another commands. To avoid you re-writing a command every time just click on your "Pointer" command, hold "Ctrl" and then click on the command you want to concatenate with it. When both are selected, choose the "Concatenate" option and click "Next".
 
-    Voilà! You have a new command that write the pointer and then read what you need.
+    Voila! You have a new command that write the pointer and then read content.

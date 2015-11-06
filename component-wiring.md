@@ -19,7 +19,7 @@ After creating your component, the Wiring module will take the shape of it and t
 
 ## Wiring example
 
-For this example we are working on a [24LC64 I²C Memory](http://ww1.microchip.com/downloads/en/DeviceDoc/21189T.pdf). We will not go though the process of desoldering your component. We assume it is already prepare to be connected.
+For this example we are working on a [24LC64 I²C Memory](http://ww1.microchip.com/downloads/en/DeviceDoc/21189T.pdf). We will not go trhough the process of desoldering your component. We assume it is already prepare to be connected.
 
 The package (datasheet):
 

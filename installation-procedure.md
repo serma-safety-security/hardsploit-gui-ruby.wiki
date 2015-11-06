@@ -9,7 +9,7 @@
   * Install cmake package with the following command:
 
   ```
-  apt-get install cmake libsqlite3-dev dfu-util 
+  apt-get install cmake libsqlite3-dev dfu-util
   ```
 
   * Install the gems needed with the command
@@ -18,12 +18,11 @@
   gem install qtbindings activerecord libusb sqlite3
   ```
 
-   For the Hardsploit GUI you can directly install the gem with the command
+   For the Hardsploit GUI you can directly install the gem with the command (replace the version by the latest)
 
    ```ruby
-   gem install hardsploit_gui-1.0.5.gem
+   gem install hardsploit_gui-1.0.17.gem
    ```
-   or download the last gem package [here](http://gitlab.opale-security.eu/hardsploit-developpers/hardsploit-gem/blob/master/) and install it manually
 
    That's it ! Hardsploit is now ready to be launched. Connect your board by USB and type in the terminal
 
