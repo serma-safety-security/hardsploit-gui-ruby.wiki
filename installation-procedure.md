@@ -18,10 +18,10 @@
   gem install qtbindings activerecord libusb sqlite3
   ```
 
-   For the Hardsploit GUI you can directly install the gem with the command (replace the version by the latest)
+   For the Hardsploit GUI you can directly install the gem with the command:
 
    ```ruby
-   gem install hardsploit_gui-1.0.17.gem
+   gem install hardsploit_gui
    ```
 
    That's it ! Hardsploit is now ready to be launched. Connect your board by USB and type in the terminal
