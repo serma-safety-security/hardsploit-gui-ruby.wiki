@@ -6,9 +6,9 @@ If an update of the Hardsploit micro controler is available:
 
 First if Hardsploit is plugged, unplug it.
 
-Find the two "USB BOOTLOADER" pins (top left part of the Hardsploit board) and connect them together with the jumper.
+Find the two "USB BOOTLOADER" pins (top left part of the Hardsploit board) and connect them together with a jumper.
 
-Connect Hardsploit to your computer and start it. Don't worry about the first red message.
+Connect Hardsploit to your computer and start it.
 
 ## dfu-util
 

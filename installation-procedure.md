@@ -1,8 +1,8 @@
 # INSTALLING THE GUI
 
-* Step by step installation
+* Step by step installation (Last Kali Linux version)
 
-  * Open a new terminal on the Kali' desktop
+  * Open a new terminal on the desktop
 
   ![open-terminal](pictures/installation-procedure/terminal.png)
 
@@ -12,16 +12,16 @@
   apt-get install cmake libsqlite3-dev dfu-util
   ```
 
-  * Install the gems needed with the command
+  * Install the gems used by Hardsploit
 
   ```ruby
   gem install qtbindings activerecord libusb sqlite3
   ```
 
-   For the Hardsploit GUI you can directly install the gem with the command:
+   Install the GUI by using the gem (replace the version by the latest)
 
    ```ruby
-   gem install hardsploit_gui
+   gem install hardsploit_gui-1.0.17.gem
    ```
 
    That's it ! Hardsploit is now ready to be launched. Connect your board by USB and type in the terminal
@@ -30,12 +30,19 @@
    hardsploit_gui
    ```
 
-   You should see one of the following message:
+   At the opening you will have in the console either this message:
 
-   ![usb-ok](pictures/installation-procedure/usb_ok.png) ![usb-nok](pictures/installation-procedure/usb_nok.png)
+   ![usb-ok](pictures/installation-procedure/usb_ok.png)
 
-  If you have the red one, please check your USB connectivity. Don't forget that if you are using a virtual machine you will have to attach Hardsploit to it.
-  Hardsploit doesn't manage hotswap yet so you will have to close the GUI, connect your board and then to launch the GUI again.
+   Or this one:
+
+   ![usb-nok](pictures/installation-procedure/usb_nok.png)
+
+  If you have this last one, please check your USB connectivity. Don't forget that if you are using a virtual machine you have to attach Hardsploit to it.
+  Hardsploit doesn't manage hotswap yet so you will have to
+  * close the GUI
+  * connect your board
+  * launch the GUI again
 
   Hardsploit can be used without being connected but you will not have the possibility to execute commands or to use the wiring helper
 

@@ -2,7 +2,7 @@
 
 * INTRODUCTION
 
-Welcome in this Hardsploit documentation. The following guide will explain you, step by step, how to use and understand the functionality offer by the Hardsploit GUI.  At the end of your reading you will be fully ready to use it for your own purpose.
+Welcome in this Hardsploit documentation. The following guide will explain you, step by step, how to use and understand the functionalities of the Hardsploit GUI.  At the end of it you will be fully ready to use it by yourself.
 To start on good bases, please read the requierments below:
 
 * REQUIERMENTS
@@ -10,4 +10,4 @@ To start on good bases, please read the requierments below:
   * Updated version of [Kali Linux](https://www.kali.org/downloads/)
   * [Hardsploit board](http://hardsploit.io/shop/) (if it wasn't obvious)
 
-And that's pretty much everything you need to complete this tutorial. You can now jump to the [installation](installation-procedure) part !
+And that's pretty much everything you need to use this documentation. You can now jump to the [installation](installation-procedure) part !

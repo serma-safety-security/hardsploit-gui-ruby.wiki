@@ -10,6 +10,9 @@ The Hardsploit wiring module was created to help you connect your component on o
 
 You can find 64 pins corresponding to different signals for different buses. For each pins, an associated led that will turn on when you need to use it.
 
+#### Be careful
+      /!\ You need to connect the Hardsploit board to you computer in order to use the wiring helper
+
 ![component-wiring-led](pictures/component-wiring/component-wiring-leds.png) K2000_STYLE
 
 
@@ -19,7 +22,7 @@ After creating your component, the Wiring module will take the shape of it and t
 
 ## Wiring example
 
-For this example we are working on a [24LC64 I²C Memory](http://ww1.microchip.com/downloads/en/DeviceDoc/21189T.pdf). We will not go trhough the process of desoldering your component. We assume it is already prepare to be connected.
+For this example we are working on a [24LC64 I²C Memory](http://ww1.microchip.com/downloads/en/DeviceDoc/21189T.pdf). We will not go through the process of desoldering your component (not always needed). We assume it is already prepare to be connected.
 
 The package (datasheet):
 
@@ -65,4 +68,4 @@ To power your component, you can find headers on both sides of the Hardsploit bo
 * Middle header -> 3.3V
 * Bottom header -> 0V / GND
 
-![component-wiring-power](pictures/component-wiring/component-wiring-power.png)
+![component-wiring-power](pictures/component-wiring/component-wiring-power.jpg)
