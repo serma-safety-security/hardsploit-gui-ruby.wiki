@@ -50,13 +50,13 @@ Here is the representation of our component:
 ---
 
 Each signal different to "NA" have a corresponding led / header on the Hardsploit board.
-By entering the wiring mode, all the leds should turned off.
+By entering the wiring mode, all the led should turned off.
 
 For our component we have 2 pins to connect:
 * The clock (I2C_CLK)
 * The SDA
 
-Now just click on the signal name / signal number you wan't to connect and look at the result directly on the Hardsploit board.
+Now just click on the signal name / signal number you want to connect and look at the result directly on the Hardsploit board.
 
 ![component-wiring-click](pictures/component-wiring/component-wiring-click.png)
 

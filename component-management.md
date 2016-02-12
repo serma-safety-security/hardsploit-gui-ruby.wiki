@@ -2,7 +2,7 @@
 
 ![full-window](pictures/component-management/full-window.png)
 
-With Harsploit, all begin with a component (a chip) that you wan't to communicate with.
+With Harsploit, all begin with a component (a chip) that you want to communicate with.
 
 That's why the first screen will show you all the chip you have already created. You can filter them with three criteria: Name, Manufacturer and Type.
 

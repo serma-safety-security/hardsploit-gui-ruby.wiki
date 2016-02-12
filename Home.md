@@ -1,6 +1,6 @@
 # HARDSPLOIT GUI DOCUMENTATION
 * SUMMARY
-    * [INTRODUCTION AND REQUIERMENTS](intro-and-requierments)
+    * [INTRODUCTION AND REQUIREMENTS](intro-and-requirements)
     * [INSTALLATION PROCEDURE](installation-procedure)
     * [COMPONENT MANAGEMENT](component-management)
     * [COMPONENT CREATION](component-creation)
