@@ -18,7 +18,7 @@
   gem install qtbindings activerecord libusb sqlite3
   ```
 
-   Install the GUI by using the gem (replace the version by the latest)
+   Install the GUI by using the gem
 
    ```ruby
    gem install hardsploit_gui
