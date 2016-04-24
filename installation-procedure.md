@@ -6,10 +6,10 @@
 
   ![open-terminal](pictures/installation-procedure/terminal.png)
 
-  * Install cmake package with the following command:
+  * Install pakages needed with the following command:
 
   ```
-  apt-get install cmake libsqlite3-dev dfu-util
+  apt-get install cmake libsqlite3-dev dfu-util libqt4-dev
   ```
 
   * Install the gems used by Hardsploit
@@ -21,7 +21,7 @@
    Install the GUI by using the gem (replace the version by the latest)
 
    ```ruby
-   gem install hardsploit_gui-1.0.17.gem
+   gem install hardsploit_gui
    ```
 
    That's it ! Hardsploit is now ready to be launched. Connect your board by USB and type in the terminal
