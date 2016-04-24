@@ -6,7 +6,7 @@
 
   ![open-terminal](pictures/installation-procedure/terminal.png)
 
-  * Install pakages needed with the following command:
+  * Install packages needed (ruby must be >= 2.1) with the following command:
 
   ```
   apt-get install ruby ruby-dev cmake libsqlite3-dev dfu-util libqt4-dev

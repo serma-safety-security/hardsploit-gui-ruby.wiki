@@ -8,7 +8,7 @@ To start on good bases, please read the requirements below:
 * REQUIREMENTS
 
   * Updated version of [Kali Linux](https://www.kali.org/downloads/)
-  * Ruby version >= 2.0 (already installed in recent Kali)
+  * Ruby version >= 2.1 (already installed in recent Kali)
   * [Hardsploit board](http://hardsploit.io/shop/) (if it wasn't obvious)
 
 And that's pretty much everything you need to use this documentation. You can now jump to the [installation](installation-procedure) part !
