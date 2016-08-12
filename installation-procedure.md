@@ -1,6 +1,6 @@
 # INSTALLING THE GUI
 
-* Step by step installation (Last Kali Linux version)
+* Step by step installation (Kali Linux, Debian or Uuntu & Mac Os is supported by homebrew)
 
   * Open a new terminal on the desktop
 
@@ -13,6 +13,13 @@
   ```
 
   * Install the gems used by Hardsploit
+
+
+  if you use GCC > 5.4 you need to use GCC 5.4 at least to be sure qtbindings gem can be compile without any issue, to do that :
+  ```
+  export CC=gcc-5
+  export CXX=g++-5
+  ```
 
   ```ruby
   gem install qtbindings activerecord libusb sqlite3
