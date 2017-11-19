@@ -15,7 +15,7 @@ Connect Hardsploit to your computer and start it.
 In order to upload the new firmware, you need to install the dfu-util package on your distribution with the command:
 
 ```
-  apt-get intall dfu-util
+  apt-get install dfu-util
 ```
 
 ## Updating
