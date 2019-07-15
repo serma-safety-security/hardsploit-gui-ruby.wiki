@@ -26,7 +26,9 @@
   ```
 
 
-  ```Sqlite (version 1.3.9)
+  * Install Sqlite (version 1.3.9):
+
+  ```
   gem install sqlite3 -v 1.3.9
   ```
 
