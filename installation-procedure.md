@@ -1,6 +1,10 @@
 # INSTALLING THE GUI
 
-* Step by step installation (Kali Linux, Debian or Uuntu & Mac Os is supported by homebrew)
+* Step by step installation (Kali Linux, Debian or Ubuntu & Mac Os is supported by homebrew)
+
+   _(For Ubuntu :_
+   _Execute all the following commands using  **sudo**  then insert  **QT_X11_NO_MITSHM=1**  at the end of the file:   **/etc/environment**  and always launch hardsploit_gui as root)_
+
 
   * Open a new terminal on the desktop
 
