@@ -25,6 +25,11 @@
   gem install qtbindings activerecord libusb sqlite3
   ```
 
+
+  ```Sqlite (version 1.3.9)
+  gem install sqlite3 -v 1.3.9
+  ```
+
    Install the GUI by using the gem
 
    ```ruby
